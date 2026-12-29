@@ -2,7 +2,7 @@
 
 **Procyberian Systems Distribution (PSD)** is a community-driven Free Software initiative developing and documenting an operating-system ecosystem. This repository hosts the PSD project profile, principles, and proposed governance charter.
 
-![PSD butterfly emblem](img/psd_new_butterfly_origami.svg)
+![PSD butterfly emblem](../img/psd_new_butterfly_origami.svg)
 
 The butterfly artwork is attributed to [Openclipart](https://openclipart.org/detail/168683/origami-butterfly) and is identified there as public domain. Use of this artwork does not itself establish ownership or registration of a PSD trademark.
 
